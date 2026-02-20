@@ -1,0 +1,53 @@
+.profile {
+  width: 320px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.description {
+  padding: 16px;
+  text-align: center;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.tag,
+.location {
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #e5e7eb;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.statsItem {
+  padding: 12px;
+  text-align: center;
+}
+
+.label {
+  display: block;
+  color: #6b7280;
+}
+
+.value {
+  display: block;
+  font-weight: 700;
+  margin-top: 4px;
+}
